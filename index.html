@@ -10,9 +10,12 @@
     <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
     <script type="module" src="https://cdn.jsdelivr.net/npm/lite-youtube-embed/+esm"></script>
     <script type="module" src="/scripts/index.js" defer></script>
+    <script src="https://web3forms.com/client/script.js" async defer></script>
 </head>
 
 <body>
+
+
 
     <div class="navbar">
         <div class="float-left">
@@ -293,6 +296,37 @@
     </div>
 </div>
 
+<div class="container-web-carousel">
+        <div class="web-carousel">
+            <div class="web-group">
+                <div class="web-card">#videos</div>
+                <div class="web-card">#roblox</div>
+                <div class="web-card">#influencer</div>
+                <div class="web-card">#youtuber</div>
+                <div class="web-card">#news</div>
+                <div class="web-card">#community</div>
+                <div class="web-card">#ItsMihai</div>
+                <div class="web-card">#power</div>
+                <div class="web-card">#shorts</div>
+                <div class="web-card">#hub</div>
+                <div class="web-card">#reels</div>
+            </div>
+            <div class="web-group">
+                <div class="web-card">#videos</div>
+                <div class="web-card">#roblox</div>
+                <div class="web-card">#influencer</div>
+                <div class="web-card">#youtuber</div>
+                <div class="web-card">#news</div>
+                <div class="web-card">#community</div>
+                <div class="web-card">#ItsMihai</div>
+                <div class="web-card">#power</div>
+                <div class="web-card">#shorts</div>
+                <div class="web-card">#hub</div>
+                <div class="web-card">#reels</div>
+            </div>
+        </div>
+    </div>
+
 <p class="merch-title">Merch</p>
 
 <div class="container-all-merch">
@@ -436,9 +470,119 @@
     </div>
 
 
+    <div class="container-web-carousel">
+        <div class="web-carousel">
+            <div class="web-group">
+                <div class="web-card">#videos</div>
+                <div class="web-card">#roblox</div>
+                <div class="web-card">#influencer</div>
+                <div class="web-card">#youtuber</div>
+                <div class="web-card">#news</div>
+                <div class="web-card">#community</div>
+                <div class="web-card">#ItsMihai</div>
+                <div class="web-card">#power</div>
+                <div class="web-card">#shorts</div>
+                <div class="web-card">#hub</div>
+                <div class="web-card">#reels</div>
+            </div>
+            <div class="web-group">
+                <div class="web-card">#videos</div>
+                <div class="web-card">#roblox</div>
+                <div class="web-card">#influencer</div>
+                <div class="web-card">#youtuber</div>
+                <div class="web-card">#news</div>
+                <div class="web-card">#community</div>
+                <div class="web-card">#ItsMihai</div>
+                <div class="web-card">#power</div>
+                <div class="web-card">#shorts</div>
+                <div class="web-card">#hub</div>
+                <div class="web-card">#reels</div>
+            </div>
+        </div>
+    </div>
 
+
+<!-- CONTACT -->
+    <p class="title-contact">Contact</p>
+
+    <div class="container-all-contact">
+        <div class="container-contact">
+            <div class="section-con1">
+                <p class="write-to-us">Write to us:</p>
+                <form action="https://api.web3forms.com/submit" method="POST">
+
+                    <!-- Replace with your Access Key -->
+                    <input type="hidden" name="access_key" value="1c0b0955-69d8-4be5-bf13-74ade9c80042">
+            
+                    <!-- Form Inputs. Each input must have a name="" attribute -->
+                    <label>Name:</label>
+                    <input class="nume" type="text" name="name" required><br>
+                    <label>Email:</label><span> </span>
+                    <input class="email" type="email" name="email" required>
+                    <p>Will be used to send the answer*</p>
+                    <label>Message:</label>
+                    <textarea name="message" required></textarea>
+            
+            
+                    <div class="align-submit">
+                        <!-- Honeypot Spam Protection -->
+                        <div class="h-captcha" data-captcha="true"></div>
+                        <button class="submit" type="submit">Submit Form</button>
+                    </div>
+
+                    <!-- Custom Confirmation / Success Page -->
+                    <input type="hidden" name="redirect" value="send.html">
+                </form>
+            </div>
+            <div class="section-con2">
+                <div class="obj-container">
+                    <model-viewer class="itsavatar" src="/obj/itsav.glb" 
+                    camera-controls 
+                    camera-orbit="-160deg" 
+                    auto-rotate
+                    disable-zoom
+                    auto-rotate-delay="0"
+                    disable-pan
+                    loading="lazy">
+                    </model-viewer>
+                </div>
+                <div class="absolute-div">
+                    <p class="itsmihai-tit">ItsMihai Official Website</p>
+                    <p>Email: <a href="mailto:itsmihai.contact@gmail.com">itsmihai.contact@gmail.com</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<footer>
+        <div class="footer">
+            <div class="up-footer">
+                <div class="program-container">
+                    <b>Program:</b>
+                    <div>
+                        <p>Monday - Friday: 8<sup>00</sup> - 18<sup>00</sup></p>
+                        <p>Saturday - Sunday: 8<sup>00</sup> - 14<sup>00</sup></p>
+                    </div>
+                </div>
+                <div class="contact-footer">
+                    <b>Contact</b>
+                    <p>Email: itsmihai.contact@gmail.com</p>
+                </div>
+            </div>
     
-    <div class="container-soon-all">
+            <div class="down-footer">
+                <p>©2026 Official ItsMihai Website. All copyrights reserved.</p>
+                <p class="devMihai">Website made by: <a href="https://mihaii.com/" target="_blank">devMihai</a></p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
+
+<!--
+<div class="container-soon-all">
         <div class="container-soon">
             <model-viewer class="itsavatar" src="/obj/itsav.glb" camera-controls auto-rotate></model-viewer>
             <div class="img-cont-soon">
@@ -450,8 +594,4 @@
             <a target="_blank" href="https://www.youtube.com/@ItsMihaii" class="link">🡥 View on YouTube </a>
         </div>
     </div>
-    
-
-</body>
-
-</html>
+-->
