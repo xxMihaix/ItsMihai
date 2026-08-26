@@ -583,19 +583,24 @@ p{
 
 /*********** Call to Action *************/
 
-.action-btn-container{
+.action-btn-container {
     display: flex;
     align-items: center;
     flex-direction: row;
     gap: 20px;
 }
 
-.act{
+.act {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #000;    
+    
     font-size: 20px;
     font-weight: bold;
     padding: 5px 35px;
     border-radius: 25px;
-    border: none;
     cursor: pointer;
 
     background-color: #ede9e9;
@@ -605,10 +610,9 @@ p{
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-
 .act:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.12);
+    transform: translateY(-1px);
+    box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.12);
 }
 
 
