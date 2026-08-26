@@ -11,6 +11,7 @@
     <script type="module" src="https://cdn.jsdelivr.net/npm/lite-youtube-embed/+esm"></script>
     <script type="module" src="/scripts/index.js" defer></script>
     <script src="https://web3forms.com/client/script.js" async defer></script>
+    <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="42bf0d85-9bd6-485a-a32e-57e5c1529f9f" data-blockingmode="auto" type="text/javascript"></script>
 </head>
 
 <body>
@@ -25,13 +26,13 @@
             </div>
         </div>
         <div class="float-right">
-            <div class="nav-button A">📌 About Me</div>
-            <div class="nav-button B">🎬 Videos</div>
-            <div class="nav-button C">🌐 Socials</div>
-            <div class="nav-button D">🛍️ Merch</div>
-            <div class="nav-button E">🤝 Community</div>
-            <div class="nav-button F">🎨 Fan Art</div>
-            <div class="nav-button G">📩 Contact</div>
+            <div class="nav-button A"><a href='/index.html#about-me'>📌 About Me</a></div>
+            <div class="nav-button B"><a href='/index.html#videos'>🎬 Videos</a></div>
+            <div class="nav-button C"><a href='/index.html#socials'>🌐 Socials</a></div>
+            <div class="nav-button D"><a href='/index.html#merch'>🛍️ Merch</a></div>
+            <div class="nav-button E"><a href='/index.html#community'>🤝 Community</a></div>
+            <div class="nav-button F"><a href='/index.html#fanart'>🎨 Fan Art</a></div>
+            <div class="nav-button G"><a href='/index.html#contact'>📩 Contact</a></div>
             <div class="menu-btn">
                 <img src="/images/menu.svg">
             </div>
@@ -39,16 +40,16 @@
     </div>
 
     <div class="menu-container">
-        <div class="menu-button a">📌 About Me</div>
-        <div class="menu-button b ">🎬 Videos</div>
-        <div class="menu-button c">🌐 Socials</div>
-        <div class="nav-button d">🛍️ Merch</div>
-        <div class="menu-button e">🤝 Community</div>
-        <div class="menu-button f">🎨 Fan Art</div>
-        <div class="menu-button g">📩 Contact</div>
+        <div class="menu-button a"><a href='/index.html#about-me'>📌 About Me</a></div>
+        <div class="menu-button b "><a href='/index.html#videos'>🎬 Videos</a></div>
+        <div class="menu-button c"><a href='/index.html#socials'>🌐 Socials</a></div>
+        <div class="menu-button d"><a href='/index.html#merch'>🛍️ Merch</a></div>
+        <div class="menu-button e"><a href='/index.html#community'>🤝 Community</a></div>
+        <div class="menu-button f"><a href='/index.html#fanart'>🎨 Fan Art</a></div>
+        <div class="menu-button g"><a href='/index.html#contact'>📩 Contact</a></div>
     </div>
 
-    <div class="header-all">
+    <div class="header-all" id="header-all">
         <div class="obj-container">
             <model-viewer class="itsavatar" src="/obj/itsav.glb" 
             camera-controls 
@@ -135,14 +136,14 @@
                     </div>
                 </div>
                 <div class="action-btn-container">
-                    <button class="act act1">Socials -></button>
-                    <button class="act act2">Contact -></button>
+                    <a href='/index.html#socials'><button class="act act1">Socials -></button></a>
+                    <a href='/index.html#contact'><button class="act act2">Contact -></button></a>
                 </div>
             </div>
         </div>
     </div>
 
-<div class="container-all-about-me">
+<div class="container-all-about-me" id="about-me">
     <p class="about-me-title">About Me</p>
     <div class="container-about-me">
         <div class="section1">
@@ -188,7 +189,7 @@
 </div>
 
 
-<p class="title-videos">Some of our videos</p>
+<p class="title-videos" id="videos">Some of our videos</p>
 <div class="container-all-videos">
     <div class="with-title">
         <div class="video-container">
@@ -210,7 +211,7 @@
 </div>
 
 
-<p class="socials-title">Social Links</p>
+<p class="socials-title" id="socials">Social Links</p>
 <div class="container-all-socials">
     <div class="container-socials">
         <div class="container-link">
@@ -327,7 +328,7 @@
         </div>
     </div>
 
-<p class="merch-title">Merch</p>
+<p class="merch-title" id="merch">Merch</p>
 
 <div class="container-all-merch">
     <div class="container-merch">
@@ -361,7 +362,7 @@
     </div>
     </div>
     
-    <div class="community-container-all">
+    <div class="community-container-all" id="community">
         <p class="community-title">Community</p>
         <div class="community-container">
             <div class="cont1">
@@ -455,7 +456,7 @@
     </div>
 
 
-    <div class="fanart-container-all">
+    <div class="fanart-container-all" id="fanart">
         <p class="fanart-title">Fan Art</p>
         <div class="fanart-container">
             <div class="fanart-description"><p><b>✨All fan art✨</b> was picked directly from our Discord server (from the <b>#fan-art channel</b>). 
@@ -463,12 +464,10 @@
             
             <div class="fanart-cont">
                 <!--Items-->
-                
+        
             </div>
         </div>
-
     </div>
-
 
     <div class="container-web-carousel">
         <div class="web-carousel">
@@ -501,15 +500,14 @@
         </div>
     </div>
 
-
 <!-- CONTACT -->
-    <p class="title-contact">Contact</p>
+    <p class="title-contact" id="contact">Contact</p>
 
     <div class="container-all-contact">
         <div class="container-contact">
             <div class="section-con1">
                 <p class="write-to-us">Write to us:</p>
-                <form action="https://api.web3forms.com/submit" method="POST">
+                <form action="https://api.web3forms.com/submit" id="1c0b0955-69d8-4be5-bf13-74ade9c80042" method="POST">
 
                     <!-- Replace with your Access Key -->
                     <input type="hidden" name="access_key" value="1c0b0955-69d8-4be5-bf13-74ade9c80042">
@@ -531,7 +529,7 @@
                     </div>
 
                     <!-- Custom Confirmation / Success Page -->
-                    <input type="hidden" name="redirect" value="send.html">
+                    <input type="hidden" name="redirect" value="/send.html">
                 </form>
             </div>
             <div class="section-con2">

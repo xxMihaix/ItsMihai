@@ -67,4 +67,10 @@ main{
     padding: 5px 17px;
     border-radius: 25px;
     cursor: pointer;
+    transition: 0.3s;
+}
+
+.go:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
 }

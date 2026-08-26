@@ -31,6 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
     carousel()
     renderArts()
     captcha()
+    logoAll()
 })
 
 function merch(){
@@ -149,16 +150,47 @@ function renderArts(){
 }
 
 function captcha() {
-    const form = document.getElementById('YOUR_FORM_ID');
+    const form = document.getElementById('1c0b0955-69d8-4be5-bf13-74ade9c80042');
 
-    form.addEventListener('submit', function (e) {
+    if (!form) return;
 
-        const hCaptcha = form.querySelector('textarea[name=h-captcha-response]').value;
+    form.addEventListener('submit', async function (e) {
+        e.preventDefault(); // Oprim trimiterea standard
 
-        if (!hCaptcha) {
-            e.preventDefault();
-            alert("Please fill out captcha field")
-            return
+        const captchaInput = form.querySelector('textarea[name=h-captcha-response]');
+        
+        if (!captchaInput || !captchaInput.value.trim()) {
+            alert("Please fill out captcha field!");
+            return;
+        }
+
+        const formData = new FormData(form);
+
+        try {
+            const response = await fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                body: formData
+            });
+
+            const data = await response.json();
+
+            if (data.success) {
+                // Redirecționare directă către pagina send.html
+                window.location.href = '/send.html';
+            } else {
+                alert("Error: " + data.message);
+            }
+        } catch (error) {
+            alert("Something went wrong. Please try again.");
         }
     });
+}
+
+function logoAll() {
+    const el = document.querySelectorAll('.logo-all');
+    el.forEach(el => {
+        el.addEventListener('click', () => {
+            window.location.href = '/';
+        })
+    })
 }
