@@ -1,21 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ItsMihai Official</title>
     <link rel="icon" href="images/Icon.png">
+    <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style/index.css">
-    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
-    <script type="module" src="https://cdn.jsdelivr.net/npm/lite-youtube-embed/+esm"></script>
-    <script type="module" src="/scripts/index.js" defer></script>
+    <script src="/scripts/common.js" defer></script>
+    <script src="/scripts/index.js" defer></script>
+    <script type="module" src="/scripts/avatar3d.js"></script>
     <script src="https://web3forms.com/client/script.js" async defer></script>
     <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="42bf0d85-9bd6-485a-a32e-57e5c1529f9f" data-blockingmode="auto" type="text/javascript"></script>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Welcome to the official ItsMihai website! Explore the latest YouTube videos, Shorts, Roblox community events, Discord server, and exclusive merch drops.">
-    <meta name="keywords" content="ItsMihai, ItsMihaii, content creator, Roblox creator, ItsMihai YouTube, ItsMihai TikTok, ItsMihai Instagram, ItsMihai Discord, ItsMihai merch">
+    <meta name="description" content="Welcome to the official ItsMihai website! Explore the latest YouTube videos, Shorts, Roblox community events and the Discord server.">
+    <meta name="keywords" content="ItsMihai, ItsMihaii, content creator, Roblox creator, ItsMihai YouTube, ItsMihai TikTok, ItsMihai Instagram, ItsMihai Discord">
     <meta name="author" content="devMihai">
     <meta name="robots" content="index, follow">
 
@@ -59,585 +63,268 @@
       "description": "Digital content creator specializing in gaming, Roblox, and short-form entertainment."
     }
     </script>
-
 </head>
 
 <body>
+<!-- navbar, mobile menu, theme + music buttons and footer are injected by /scripts/common.js -->
 
+<!-- HERO -->
+<header class="hero" id="top">
+    <div class="hero__blobs" aria-hidden="true"><i></i><i></i><i></i></div>
 
+    <div class="hero__marquee" aria-hidden="true">
+        <div class="hero__row"><span>ItsMihai ✦ ItsMihai ✦ ItsMihai ✦ ItsMihai ✦ ItsMihai ✦ ItsMihai ✦&nbsp;</span><span>ItsMihai ✦ ItsMihai ✦ ItsMihai ✦ ItsMihai ✦ ItsMihai ✦ ItsMihai ✦&nbsp;</span></div>
+        <div class="hero__row hero__row--rev"><span>ItsMihai ✦ ItsMihai ✦ ItsMihai ✦ ItsMihai ✦ ItsMihai ✦ ItsMihai ✦&nbsp;</span><span>ItsMihai ✦ ItsMihai ✦ ItsMihai ✦ ItsMihai ✦ ItsMihai ✦ ItsMihai ✦&nbsp;</span></div>
+    </div>
 
-    <div class="navbar">
-        <div class="float-left">
-            <div class="logo-all">
-                <div class="img-cont-profile"><img src="/images/ProfilePic.jpg"></div>
-                <p class="logo-name">ItsMihai</p>
+    <div class="hero__inner">
+        <div class="hero__text">
+            <span class="pill"><span class="dot"></span> Content creator from Romania</span>
+            <h1 class="hero__title">What's up?<br>Welcome to our <span class="roles"><span class="roles__track"><span>Community</span><span>Family</span><span>Friendship</span><span>Hub</span><span>Community</span></span></span></h1>
+            <p class="hero__lead">Videos, Roblox and Discord — everything ItsMihai, all in one place.</p>
+            <div class="hero__actions">
+                <a href="#socials" class="btn btn--accent">Socials <span class="btn__arrow">→</span></a>
+                <a href="#contact" class="btn btn--ghost">Contact <span class="btn__arrow">→</span></a>
             </div>
         </div>
-        <div class="float-right">
-            <div class="nav-button A"><a href='/index.html#about-me'>📌 About Me</a></div>
-            <div class="nav-button B"><a href='/index.html#videos'>🎬 Videos</a></div>
-            <div class="nav-button C"><a href='/index.html#socials'>🌐 Socials</a></div>
-            <div class="nav-button D"><a href='/index.html#merch'>🛍️ Merch</a></div>
-            <div class="nav-button E"><a href='/index.html#community'>🤝 Community</a></div>
-            <div class="nav-button F"><a href='/index.html#fanart'>🎨 Fan Art</a></div>
-            <div class="nav-button G"><a href='/index.html#contact'>📩 Contact</a></div>
-            <div class="menu-btn">
-                <img src="/images/menu.svg">
+
+        <div class="hero__avatar">
+            <div class="avatar-stage">
+                <div class="avatar-ring" aria-hidden="true"></div>
+                <div class="avatar3d" data-avatar="hero" role="img" aria-label="ItsMihai 3D avatar"></div>
             </div>
+            <span class="avatar-hint">Click me to say hi 👋 · drag to spin</span>
         </div>
     </div>
 
-    <div class="menu-container">
-        <div class="menu-button a"><a href='/index.html#about-me'>📌 About Me</a></div>
-        <div class="menu-button b "><a href='/index.html#videos'>🎬 Videos</a></div>
-        <div class="menu-button c"><a href='/index.html#socials'>🌐 Socials</a></div>
-        <div class="menu-button d"><a href='/index.html#merch'>🛍️ Merch</a></div>
-        <div class="menu-button e"><a href='/index.html#community'>🤝 Community</a></div>
-        <div class="menu-button f"><a href='/index.html#fanart'>🎨 Fan Art</a></div>
-        <div class="menu-button g"><a href='/index.html#contact'>📩 Contact</a></div>
-    </div>
+    <a href="#about-me" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</header>
 
-    <div class="header-all" id="header-all">
-        <div class="obj-container">
-            <model-viewer class="itsavatar" src="/obj/itsav.glb" 
-            camera-controls 
-            camera-orbit="-160deg" 
-            auto-rotate
-            disable-zoom
-            auto-rotate-delay="0"
-            disable-pan
-            loading="lazy">
-        </model-viewer>
+<!-- ABOUT -->
+<section class="section" id="about-me">
+    <div class="wrap">
+        <div class="section__head reveal">
+            <span class="eyebrow">01 — About me</span>
+            <h2 class="section__title">I am ItsMihai, <em>just a content creator here!</em></h2>
         </div>
 
-        <div class="carousel carousel1">
-            <div class="group group1">
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
+        <div class="about">
+            <div class="about__video reveal">
+                <button class="yt-facade" data-yt="qhRsq_jcbvM" data-title="GTA 6's First Week Is Insane" aria-label="Play video: GTA 6's First Week Is Insane">
+                    <img src="https://i.ytimg.com/vi/qhRsq_jcbvM/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qhRsq_jcbvM/hqdefault.jpg'" alt="" loading="lazy">
+                    <span class="yt-facade__play" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3Z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
+                    <span class="yt-facade__title">GTA 6's First Week Is Insane</span>
+                </button>
             </div>
-            <div aria-hidden class="group group1">
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-            </div>
-        </div>
 
-        <div class="carousel carousel2">
-            <div class="group group2">
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-            </div>
-            <div aria-hidden class="group group2">
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-                <div class="card">ItsMihai</div>
-            </div>
-        </div>
+            <div class="about__info">
+                <div class="card reveal">
+                    <p>Hello! I am <strong>ItsMihai</strong> (Mihai), a creator from Romania making content for everyone. I'm super happy to be building my own community with you being in!</p>
+                </div>
+                <div class="card reveal">
+                    <p>I like to build websites, like this one made by me. Also we have a section dedicated to related websites that I made.</p>
+                </div>
 
-        <div class="header-end-container">
-            <div class="shape">
-                <p class="tit1">What's up?</p>
-                <div class="tit2-container">
-                    <p class="tit2">Welcome to our wonderful</p>
-                    <div class="roles-container">
-                        <div class="roles">
-                            <div class="role">Community</div>
-                            <div class="role">Family</div>
-                            <div class="role">Friend Ship</div>
-                            <div class="role">Hub</div>
-                            <div class="role">Community</div>
-                        </div>
+                <div class="quick reveal">
+                    <p class="quick__label">Quick social links</p>
+                    <div class="quick__icons">
+                        <a target="_blank" rel="noopener" href="https://www.youtube.com/@ItsMihaii" aria-label="YouTube"><img src="/images/socialLogo/youtube.png" alt=""></a>
+                        <a target="_blank" rel="noopener" href="https://www.tiktok.com/@itsmihai" aria-label="TikTok"><img src="/images/socialLogo/tiktok.png" alt=""></a>
+                        <a target="_blank" rel="noopener" href="https://www.instagram.com/its_mihaii/" aria-label="Instagram"><img src="/images/socialLogo/instagram.png" alt=""></a>
+                        <a target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=61590024694649" aria-label="Facebook"><img src="/images/socialLogo/facebook.svg" alt=""></a>
+                        <a target="_blank" rel="noopener" href="https://discord.com/invite/ckb9uyJJu4" aria-label="Discord"><img src="/images/socialLogo/discord.png" alt=""></a>
                     </div>
                 </div>
-                <div class="action-btn-container">
-                    <a href="/index.html#socials" class="act act1">Socials -></a>
-                    <a href="/index.html#contact" class="act act2">Contact -></a>
+
+                <div class="quick reveal">
+                    <p class="quick__label">Quick on Roblox</p>
+                    <div class="quick__roblox">
+                        <img src="/images/socialLogo/roblox.png" alt="Roblox Logo">
+                        <a target="_blank" rel="noopener" href="https://www.roblox.com/users/2601478438/profile" class="chip">Profile ↗</a>
+                        <a target="_blank" rel="noopener" href="https://www.roblox.com/communities/17370763/ItsMihai#!/about" class="chip">Group ↗</a>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
+</section>
 
-<div class="container-all-about-me" id="about-me">
-    <p class="about-me-title">About Me</p>
-    <div class="container-about-me">
-        <div class="section1">
-            
-                <div class="container-tit">
-                    <p class="title-text">I am ItsMihai, just a content creator here!</p>
-                </div>
-                <div class="video-container-header">
-                    <iframe class="video"
-                        src="https://www.youtube.com/embed/45K7b0LK6qs" 
-                        title="YouTube video player" 
-                        frameborder="0" 
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                        referrerpolicy="strict-origin-when-cross-origin" 
-                        allowfullscreen>
-                    </iframe>
-                </div>            
-        </div>
-
-        <div class="section2">
-            <div class="description-container description-container1">
-                <p class="description1">Hello! I am <strong>ItsMihai</strong> (Mihai), a creator from Romania making content for everyone. I'm super happy to be building my own community with you being in!</p>
-            </div>   
-            <div class="description-container description-container2"> 
-                <p class="description2">I like to build websites, like this one made by me. Also we have a section dedicated to related websites that I made.</p>
+<!-- VIDEOS -->
+<section class="section section--tint" id="videos">
+    <div class="wrap">
+        <div class="section__head section__head--row reveal">
+            <div>
+                <span class="eyebrow">02 — Videos</span>
+                <h2 class="section__title">Some of <em>our videos</em></h2>
             </div>
-            <p class="social-links-tit">Quick Social Links:</p>
-            <div class="container-social-quick">
-                <a target="_blank" href="https://www.youtube.com/@ItsMihaii"><div class="social-quick"><img src="/images/socialLogo/youtube.png"></div></a >
-                <a target="_blank" href="https://www.tiktok.com/@itsmihai"><div class="social-quick"><img src="/images/socialLogo/tiktok.png"></div></a >
-                <a target="_blank" href="https://www.instagram.com/its_mihaii/"><div class="social-quick"><img src="/images/socialLogo/instagram.png"></div></a >
-                <a target="_blank" href="https://www.facebook.com/profile.php?id=61590024694649"><div class="social-quick"><img src="/images/socialLogo/facebook.svg"></div></a >
-                <a target="_blank" href="https://discord.com/invite/ckb9uyJJu4"><div class="social-quick"><img src="/images/socialLogo/discord.png"></div></a >
-            </div>
-            <p class="social-roblox-tit">Quick on Roblox:</p>
-            <div class="container-roblox-quick">
-                <div class="social-quick"><img src="/images/socialLogo/roblox.png" alt="Roblox Logo"></div>
-                <a href="https://www.roblox.com/users/2601478438/profile" class="social-roblox"><p>Profile</p></a>
-                <a href="https://www.roblox.com/communities/17370763/ItsMihai#!/about" class="social-roblox"><p>Group</p></a>
-            </div>
+            <a target="_blank" rel="noopener" href="https://www.youtube.com/@ItsMihaii/shorts" class="btn btn--accent">View all videos <span class="btn__arrow">→</span></a>
         </div>
     </div>
+    <div class="shorts">
+        <div class="shorts__track carousel-track"></div>
+    </div>
+</section>
+
+<!-- SOCIALS -->
+<section class="section" id="socials">
+    <div class="wrap">
+        <div class="section__head reveal">
+            <span class="eyebrow">03 — Socials</span>
+            <h2 class="section__title">Find me <em>everywhere</em></h2>
+        </div>
+
+        <div class="socials">
+            <article class="social reveal">
+                <div class="social__body">
+                    <div class="social__name"><img src="/images/socialLogo/youtube.png" alt="">Youtube</div>
+                    <p class="social__why">Why I post here?</p>
+                    <p class="social__desc">Is my first platform, from here I started, so I keep posting.</p>
+                    <a target="_blank" rel="noopener" href="https://www.youtube.com/@ItsMihaii" class="btn btn--accent btn--sm">Visit Profile <span class="btn__arrow">→</span></a>
+                </div>
+                <div class="social__tile social__tile--yt" aria-hidden="true"><img src="/images/socialLogo/youtube.png" alt=""><span>@ItsMihaii</span></div>
+            </article>
+            <article class="social reveal">
+                <div class="social__body">
+                    <div class="social__name"><img src="/images/socialLogo/tiktok.png" alt="">TikTok</div>
+                    <p class="social__why">Why I post here?</p>
+                    <p class="social__desc">I like when I post a new video and blow up, not much, like 1.000 views.</p>
+                    <a target="_blank" rel="noopener" href="https://www.tiktok.com/@itsmihai" class="btn btn--accent btn--sm">Visit Profile <span class="btn__arrow">→</span></a>
+                </div>
+                <div class="social__tile social__tile--tt" aria-hidden="true"><img src="/images/socialLogo/tiktok.png" alt=""><span>@itsmihai</span></div>
+            </article>
+            <article class="social reveal">
+                <div class="social__body">
+                    <div class="social__name"><img src="/images/socialLogo/instagram.png" alt="">Instagram</div>
+                    <p class="social__why">Why I post here?</p>
+                    <p class="social__desc">I get like 2.000 views each reel, is ok but I hope to get more.</p>
+                    <a target="_blank" rel="noopener" href="https://www.instagram.com/its_mihaii/" class="btn btn--accent btn--sm">Visit Profile <span class="btn__arrow">→</span></a>
+                </div>
+                <div class="social__tile social__tile--ig" aria-hidden="true"><img src="/images/socialLogo/instagram.png" alt=""><span>@its_mihaii</span></div>
+            </article>
+            <article class="social reveal">
+                <div class="social__body">
+                    <div class="social__name"><img src="/images/socialLogo/facebook.svg" alt="">Facebook</div>
+                    <p class="social__why">Why I post here?</p>
+                    <p class="social__desc">Recently I blew up in views, so I keep posting to see what will be the future.</p>
+                    <a target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=61590024694649" class="btn btn--accent btn--sm">Visit Profile <span class="btn__arrow">→</span></a>
+                </div>
+                <div class="social__tile social__tile--fb" aria-hidden="true"><img src="/images/socialLogo/facebook.svg" alt=""><span>ItsMihai</span></div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<div class="tags" aria-hidden="true">
+    <div class="tags__track"><span>#videos</span><span>#roblox</span><span>#influencer</span><span>#youtuber</span><span>#news</span><span>#community</span><span>#ItsMihai</span><span>#power</span><span>#shorts</span><span>#hub</span><span>#reels</span><span>#videos</span><span>#roblox</span><span>#influencer</span><span>#youtuber</span><span>#news</span><span>#community</span><span>#ItsMihai</span><span>#power</span><span>#shorts</span><span>#hub</span><span>#reels</span></div>
 </div>
 
-
-<p class="title-videos" id="videos">Some of our videos</p>
-<div class="container-all-videos">
-    <div class="with-title">
-        <div class="video-container">
-            <div class="carousel-track">
-                        
-                <a href="" target="_blank" class="video-card">
-                    <img src="/images/Thumbnails/1.png">
-                    <div class="yt-shorts">
-                        <img src="/images/socialLogo/YoutubeShorts.webp">
-                    </div>
-                </a>
-            
-            </div>
+<!-- COMMUNITY -->
+<section class="section section--tint" id="community">
+    <div class="wrap">
+        <div class="section__head reveal">
+            <span class="eyebrow">04 — Community</span>
+            <h2 class="section__title">Join <em>the crew</em></h2>
         </div>
-        <div class="center-button">
-            <a target="_blank" href="https://www.youtube.com/@ItsMihaii/shorts" class="view-all-vids-container"><div class="view-all-vids">View all videos -></div></a>
+
+        <div class="community">
+            <article class="comm comm--discord reveal">
+                <div class="comm__head"><span class="comm__logo"><img src="/images/socialLogo/discord.png" alt=""></span><div><h3>Discord</h3><p>Chat, Q&amp;As, fan art &amp; first news</p></div><span class="comm__live"><i></i>Online</span></div>
+                <p class="comm__label">Benefits</p>
+                <ul class="comm__list bens">
+                    <li class="ben"><span class="ben__ic">📣</span><b>Instant updates</b><span class="ben__d">Get notified the moment new videos, Shorts.</span></li>
+                    <li class="ben"><span class="ben__ic">💬</span><b>Direct contact</b><span class="ben__d">Chat directly with ItsMihai in exclusive Q&amp;As.</span></li>
+                    <li class="ben"><span class="ben__ic">💡</span><b>Content feedback</b><span class="ben__d">Share video ideas and influence future uploads.</span></li>
+                    <li class="ben"><span class="ben__ic">🎁</span><b>Special perks</b><span class="ben__d">Unlock unique roles, badges, and secret channel access.</span></li>
+                </ul>
+                <p class="comm__label">Community photos</p>
+                <div class="comm__gallery">
+                    <a href="/images/discordMemes/1.png" target="_blank"><img src="/images/discordMemes/1.png" alt="" loading="lazy"></a>
+                    <a href="/images/discordMemes/2.png" target="_blank"><img src="/images/discordMemes/2.png" alt="" loading="lazy"></a>
+                    <a href="/images/discordMemes/3.png" target="_blank"><img src="/images/discordMemes/3.png" alt="" loading="lazy"></a>
+                    <a href="/images/discordMemes/4.png" target="_blank"><img src="/images/discordMemes/4.png" alt="" loading="lazy"></a>
+                    <a href="/images/discordMemes/5.png" target="_blank"><img src="/images/discordMemes/5.png" alt="" loading="lazy"></a>
+                    <a href="/images/discordMemes/6.png" target="_blank"><img src="/images/discordMemes/6.png" alt="" loading="lazy"></a>
+                    <a href="/images/discordMemes/7.png" target="_blank"><img src="/images/discordMemes/7.png" alt="" loading="lazy"></a>
+                </div>
+                <a class="join" target="_blank" rel="noopener" href="https://discord.com/invite/ckb9uyJJu4"><span class="join__txt"><b>Join the Discord</b><small>discord.com/invite/ckb9uyJJu4</small></span><span class="join__go">→</span></a>
+            </article>
+
+            <article class="comm comm--roblox reveal">
+                <div class="comm__head"><span class="comm__logo"><img src="/images/socialLogo/roblox.png" alt=""></span><div><h3>Roblox Group</h3><p>Play together, ranks &amp; drip</p></div><span class="comm__live"><i></i>Open</span></div>
+                <p class="comm__label">Benefits</p>
+                <ul class="comm__list bens">
+                    <li class="ben"><span class="ben__ic">🎮</span><b>Exclusive gameplay</b><span class="ben__d">Join VIP servers and play with ItsMihai live.</span></li>
+                    <li class="ben"><span class="ben__ic">👕</span><b>First look</b><span class="ben__d">Get early access to new Roblox clothing drops.</span></li>
+                    <li class="ben"><span class="ben__ic">💬</span><b>Roblox hub</b><span class="ben__d">Meet players, make friends, and find teammates.</span></li>
+                    <li class="ben"><span class="ben__ic">🎖️</span><b>Special roles</b><span class="ben__d">Unlock ranks based on contributions made.</span></li>
+                </ul>
+                <p class="comm__label">Store clothes</p>
+                <div class="comm__gallery">
+                    <a href="https://www.roblox.com/catalog/121074037884460/ItsMihai-Merch" target="_blank"><img src="/images/clothes/1.png" alt="" loading="lazy"></a>
+                    <a href="https://www.roblox.com/catalog/90580257847801/V-Drip-Black-Hoodie-Shirt" target="_blank"><img src="/images/clothes/2.png" alt="" loading="lazy"></a>
+                    <a href="https://www.roblox.com/catalog/121576676025083/White-Drip-Hoodie" target="_blank"><img src="/images/clothes/3.png" alt="" loading="lazy"></a>
+                    <a href="https://www.roblox.com/catalog/103683415950124/Basketball-24-Black-Shirt" target="_blank"><img src="/images/clothes/4.png" alt="" loading="lazy"></a>
+                    <a href="https://www.roblox.com/catalog/133503203144440/Grey-Suit-Black-Vest" target="_blank"><img src="/images/clothes/5.png" alt="" loading="lazy"></a>
+                    <a href="https://www.roblox.com/catalog/130231198231534/White-and-Black-Marshmallow-Shirt" target="_blank"><img src="/images/clothes/6.png" alt="" loading="lazy"></a>
+                    <a href="https://www.roblox.com/catalog/122376746552044/Black-Gangster-Hoodie-Shirt" target="_blank"><img src="/images/clothes/7.png" alt="" loading="lazy"></a>
+                </div>
+                <a class="join" target="_blank" rel="noopener" href="https://www.roblox.com/communities/17370763/ItsMihai#!/about"><span class="join__txt"><b>Join the Roblox Group</b><small>roblox.com/communities/17370763/ItsMihai</small></span><span class="join__go">→</span></a>
+            </article>
         </div>
     </div>
+</section>
+
+<!-- FAN ART -->
+<section class="section" id="fanart">
+    <div class="wrap">
+        <div class="section__head reveal">
+            <span class="eyebrow">05 — Fan art</span>
+            <h2 class="section__title">Made by <em>you</em></h2>
+            <p class="section__lead"><b>✨All fan art✨</b> was picked directly from our Discord server (from the <b>#fan-art channel</b>). Below are some of our <b>favorite creations</b> of the new ItsMihai!</p>
+        </div>
+        <div class="fanart fanart-cont"></div>
+    </div>
+</section>
+
+<div class="tags tags--rev" aria-hidden="true">
+    <div class="tags__track"><span>#videos</span><span>#roblox</span><span>#influencer</span><span>#youtuber</span><span>#news</span><span>#community</span><span>#ItsMihai</span><span>#power</span><span>#shorts</span><span>#hub</span><span>#reels</span><span>#videos</span><span>#roblox</span><span>#influencer</span><span>#youtuber</span><span>#news</span><span>#community</span><span>#ItsMihai</span><span>#power</span><span>#shorts</span><span>#hub</span><span>#reels</span></div>
 </div>
-
-
-<p class="socials-title" id="socials">Social Links</p>
-<div class="container-all-socials">
-    <div class="container-socials">
-        <div class="container-link">
-            <div class="section1-link">
-                <div class="cont-name">
-                    <div class="icon-container"><img src="/images/socialLogo/youtube.png"></div>
-                    <p class="social-name">Youtube</p>
-                </div>
-                <div class="social-des">
-                    <p class="why-title">Why I post here?</p>
-                    <p class="social-description">Is my first platform, from here I started, so I keep posting.</p>
-                </div>
-            </div>
-            <div class="section2-link">
-                <div class="img-profile-cont">
-                    <img src="/images/ProfilesImg/YoutubeProfile.png">
-                </div>
-                <div class="container-visit-profile">
-                    <a target="_blank" href="https://www.youtube.com/@ItsMihaii"><div class="button-visit-profile">Visit Profile -></div></a>
-                </div>
-            </div>
-        </div>
-        <div class="container-link">
-            <div class="section1-link">
-                <div class="cont-name">
-                    <div class="icon-container"><img src="/images/socialLogo/tiktok.png"></div>
-                    <p class="social-name">TikTok</p>
-                </div>
-                <div class="social-des">
-                    <p class="why-title">Why I post here?</p>
-                    <p class="social-description">I like when I post a new video and blow up, not much, like 1.000 views.</p>
-                </div>
-            </div>
-            <div class="section2-link">
-                <div class="img-profile-cont">
-                    <img src="/images/ProfilesImg/TikTokProfile.png">
-                </div>
-                <div class="container-visit-profile">
-                    <a target="_blank" href="https://www.tiktok.com/@itsmihai"><div class="button-visit-profile">Visit Profile -></div></a>
-                </div>
-            </div>
-        </div>
-        <div class="container-link">
-            <div class="section1-link">
-                <div class="cont-name">
-                    <div class="icon-container"><img src="/images/socialLogo/instagram.png"></div>
-                    <p class="social-name">Instagram</p>
-                </div>
-                <div class="social-des">
-                    <p class="why-title">Why I post here?</p>
-                    <p class="social-description">I get like 2.000 views each reel, is ok but I hope to get more.</p>
-                </div>
-            </div>
-            <div class="section2-link">
-                <div class="img-profile-cont">
-                    <img src="/images/ProfilesImg/InstagramProfile.png">
-                </div>
-                <div class="container-visit-profile">
-                    <a target="_blank" href="https://www.instagram.com/its_mihaii/"><div class="button-visit-profile">Visit Profile -></div></a>
-                </div>
-            </div>
-        </div>
-        <div class="container-link">
-            <div class="section1-link">
-                <div class="cont-name">
-                    <div class="icon-container"><img src="/images/socialLogo/facebook.svg"></div>
-                    <p class="social-name">Facebook</p>
-                </div>
-                <div class="social-des">
-                    <p class="why-title">Why I post here?</p>
-                    <p class="social-description">Recently I blew up in views, so I keep posting to see what will be the future.</p>
-                </div>
-            </div>
-            <div class="section2-link">
-                <div class="img-profile-cont">
-                    <img src="/images/ProfilesImg/FacebookProfile.png">
-                </div>
-                <div class="container-visit-profile">
-                    <a target="_blank" href="https://www.facebook.com/profile.php?id=61590024694649"><div class="button-visit-profile">Visit Profile -></div></a>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<div class="container-web-carousel">
-        <div class="web-carousel">
-            <div class="web-group">
-                <div class="web-card">#videos</div>
-                <div class="web-card">#roblox</div>
-                <div class="web-card">#influencer</div>
-                <div class="web-card">#youtuber</div>
-                <div class="web-card">#news</div>
-                <div class="web-card">#community</div>
-                <div class="web-card">#ItsMihai</div>
-                <div class="web-card">#power</div>
-                <div class="web-card">#shorts</div>
-                <div class="web-card">#hub</div>
-                <div class="web-card">#reels</div>
-            </div>
-            <div class="web-group">
-                <div class="web-card">#videos</div>
-                <div class="web-card">#roblox</div>
-                <div class="web-card">#influencer</div>
-                <div class="web-card">#youtuber</div>
-                <div class="web-card">#news</div>
-                <div class="web-card">#community</div>
-                <div class="web-card">#ItsMihai</div>
-                <div class="web-card">#power</div>
-                <div class="web-card">#shorts</div>
-                <div class="web-card">#hub</div>
-                <div class="web-card">#reels</div>
-            </div>
-        </div>
-    </div>
-
-<p class="merch-title" id="merch">Merch</p>
-
-<div class="container-all-merch">
-    <div class="container-merch">
-        <div class="section1-merch">
-
-            <div class="img-merch-container-all">
-                <div class="arrow-left"><</div>
-                <div class="img-merch-container">
-                    <img class="img-merch" src="/images/merchImages/Front.png">
-                </div>
-                <div class="arrow-right">></div>
-            </div>
-
-            <div class="other-img-cont">
-                <div class="img1"><img src="/images/merchImages/Front.png"></div>
-                <div class="img2"><img src="/images/merchImages/Back.png"></div>
-            </div>
-        </div>
-        <div class="section2-merch">
-            <p class="title-merch">✨Official ItsMihai Shirt✨</p>
-            <div class="description-merch">Our official t-shirt is made of <b>100% cotton</b>. To maintain its quality for as long as possible, we recommend that you wash it for the first time <b>at least 48 hours</b> after receiving it, at a <b>temperature of 30°C</b>. Avoid using <b>bleach or chlorine-based agents</b> and <b>do not dry the t-shirt in the dryer.</b></div>
-            <p class="size-title">Size:</p>
-            <div class="size-container">
-                <div class="size">S</div>
-                <div class="size">M</div>
-                <div class="size">L</div>
-            </div>
-            <p class="price">Price: N/A</p>
-            <div class="buy-button">Buy (Coming Soon)</div>
-        </div>
-    </div>
-    </div>
-    
-    <div class="community-container-all" id="community">
-        <p class="community-title">Community</p>
-        <div class="community-container">
-            <div class="cont1">
-                <div class="title-container">
-                    <div class="svg-container">
-                        <img src="/images/socialLogo/discord.png">
-                    </div>
-                    <p class="name-community">Discord</p>
-                </div>
-                <div class="cont1-down">
-                    <div class="benefits-container">
-                        <p class="benefits-title">Benefits:</p>
-                        <div class="benefits-list">
-                            <p>📣 <b>Instant updates </b> — Get notified the moment new videos, Shorts.</p>
-                            <p>💬 <b>Direct contact </b> — Chat directly with ItsMihai in exclusive Q&As.</p>
-                            <p>💡 <b>Content feedback </b> — Share video ideas and influence future uploads.</p>
-                            <p>🎁 <b>Special perks </b> — Unlock unique roles, badges, and secret channel access.</p>
-                        </div>
-                    </div>
-    
-                    <div class="photo-container">
-                        <p class="photo-title">Community Photos:</p>
-                        <div class="photo-galery">
-                            <a href="/images/discordMemes/1.png" target="_blank"><div class="img-cont"><img src="/images/discordMemes/1.png"></div></a>
-                            <a href="/images/discordMemes/2.png" target="_blank"><div class="img-cont"><img src="/images/discordMemes/2.png"></div></a>
-                            <a href="/images/discordMemes/3.png" target="_blank"><div class="img-cont"><img src="/images/discordMemes/3.png"></div></a>
-                            <a href="/images/discordMemes/4.png" target="_blank"><div class="img-cont"><img src="/images/discordMemes/4.png"></div></a>
-                            <a href="/images/discordMemes/5.png" target="_blank"><div class="img-cont"><img src="/images/discordMemes/5.png"></div></a>
-                            <a href="/images/discordMemes/6.png" target="_blank"><div class="img-cont"><img src="/images/discordMemes/6.png"></div></a>
-                            <a href="/images/discordMemes/7.png" target="_blank"><div class="img-cont"><img src="/images/discordMemes/7.png"></div></a>
-                        </div>
-                    </div>
-    
-    
-                    <div class="join-container">
-                        <div class="cont-all">
-                            <div class="flex">
-                                <div class="lupa"><img src="/images/lupa.png"></div>
-                                <div class="cont-link"><p>discord.com/invite/ckb9uyJJu4</p></div>
-                            </div>
-                            <a target="_blank" href="https://discord.com/invite/ckb9uyJJu4"><div class="join-btn">Join</div></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="cont1">
-                <div class="title-container">
-                    <div class="svg-container">
-                        <img src="/images/socialLogo/roblox.png">
-                    </div>
-                    <p class="name-community">Roblox Group</p>
-                </div>
-                <div class="cont1-down">
-                    <div class="benefits-container">
-                        <p class="benefits-title">Benefits:</p>
-                        <div class="benefits-list">
-                            <p>🎮 <b>Exclusive gameplay </b> — Join VIP servers and play with ItsMihai live.</p>
-                            <p>👕 <b>First look </b> — Get early access to limited merch drops.</p>
-                            <p>💬 <b>Roblox hub </b> — Meet players, make friends, and find teammates.</p>
-                            <p>🎖️ <b>Special roles </b> — Unlock ranks based on contributions made.</p>
-                        </div>
-                    </div>
-    
-                    <div class="photo-container">
-                        <p class="photo-title">Store Clothes:</p>
-                        <div class="photo-galery">
-                            <a href="https://www.roblox.com/catalog/121074037884460/ItsMihai-Merch" target="_blank"><div class="img-cont"><img src="/images/clothes/1.png"></div></a>
-                            <a href="https://www.roblox.com/catalog/90580257847801/V-Drip-Black-Hoodie-Shirt" target="_blank"><div class="img-cont"><img src="/images/clothes/2.png"></div></a>
-                            <a href="https://www.roblox.com/catalog/121576676025083/White-Drip-Hoodie" target="_blank"><div class="img-cont"><img src="/images/clothes/3.png"></div></a>
-                            <a href="https://www.roblox.com/catalog/103683415950124/Basketball-24-Black-Shirt" target="_blank"><div class="img-cont"><img src="/images/clothes/4.png"></div></a>
-                            <a href="https://www.roblox.com/catalog/133503203144440/Grey-Suit-Black-Vest" target="_blank"><div class="img-cont"><img src="/images/clothes/5.png"></div></a>
-                            <a href="https://www.roblox.com/catalog/130231198231534/White-and-Black-Marshmallow-Shirt" target="_blank"><div class="img-cont"><img src="/images/clothes/6.png"></div></a>
-                            <a href="https://www.roblox.com/catalog/122376746552044/Black-Gangster-Hoodie-Shirt" target="_blank"><div class="img-cont"><img src="/images/clothes/7.png"></div></a>
-                        </div>
-                    </div>
-    
-    
-                    <div class="join-container">
-                        <div class="cont-all">
-                            <div class="flex">
-                                <div class="lupa"><img src="/images/lupa.png"></div>
-                                <div class="cont-link"><p>roblox.com/communities/17370763/ItsMihai#!/about</p></div>
-                            </div>
-                            <a target="_blank" href="https://www.roblox.com/communities/17370763/ItsMihai#!/about"><div class="join-btn">Join</div></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-
-    <div class="fanart-container-all" id="fanart">
-        <p class="fanart-title">Fan Art</p>
-        <div class="fanart-container">
-            <div class="fanart-description"><p><b>✨All fan art✨</b> was picked directly from our Discord server (from the <b>#fan-art channel</b>). 
-                Below are some of our <b>favorite creations</b>, credited with their creators' Discord usernames!</p></div>
-            
-            <div class="fanart-cont">
-                <!--Items-->
-        
-            </div>
-        </div>
-    </div>
-
-    <div class="container-web-carousel">
-        <div class="web-carousel">
-            <div class="web-group">
-                <div class="web-card">#videos</div>
-                <div class="web-card">#roblox</div>
-                <div class="web-card">#influencer</div>
-                <div class="web-card">#youtuber</div>
-                <div class="web-card">#news</div>
-                <div class="web-card">#community</div>
-                <div class="web-card">#ItsMihai</div>
-                <div class="web-card">#power</div>
-                <div class="web-card">#shorts</div>
-                <div class="web-card">#hub</div>
-                <div class="web-card">#reels</div>
-            </div>
-            <div class="web-group">
-                <div class="web-card">#videos</div>
-                <div class="web-card">#roblox</div>
-                <div class="web-card">#influencer</div>
-                <div class="web-card">#youtuber</div>
-                <div class="web-card">#news</div>
-                <div class="web-card">#community</div>
-                <div class="web-card">#ItsMihai</div>
-                <div class="web-card">#power</div>
-                <div class="web-card">#shorts</div>
-                <div class="web-card">#hub</div>
-                <div class="web-card">#reels</div>
-            </div>
-        </div>
-    </div>
 
 <!-- CONTACT -->
-    <p class="title-contact" id="contact">Contact</p>
+<section class="section" id="contact">
+    <div class="wrap">
+        <div class="section__head reveal">
+            <span class="eyebrow">06 — Contact</span>
+            <h2 class="section__title">Let's <em>talk</em></h2>
+        </div>
 
-    <div class="container-all-contact">
-        <div class="container-contact">
-            <div class="section-con1">
-                <p class="write-to-us">Write to us:</p>
-                <form action="https://api.web3forms.com/submit" id="1c0b0955-69d8-4be5-bf13-74ade9c80042" method="POST">
-
-                    <!-- Replace with your Access Key -->
-                    <input type="hidden" name="access_key" value="1c0b0955-69d8-4be5-bf13-74ade9c80042">
-            
-                    <!-- Form Inputs. Each input must have a name="" attribute -->
-                    <label>Name:</label>
-                    <input class="nume" type="text" name="name" required><br>
-                    <label>Email:</label><span> </span>
-                    <input class="email" type="email" name="email" required>
-                    <p>Will be used to send the answer*</p>
-                    <label>Message:</label>
-                    <textarea name="message" required></textarea>
-            
-            
-                    <div class="align-submit">
-                        <!-- Honeypot Spam Protection -->
-                        <div class="h-captcha" data-captcha="true"></div>
-                        <button class="submit" type="submit">Submit Form</button>
-                    </div>
-
-                    <!-- Custom Confirmation / Success Page -->
-                    <input type="hidden" name="redirect" value="/send.html">
-                </form>
-            </div>
-            <div class="section-con2">
-                <div class="obj-container">
-                    <model-viewer class="itsavatar" src="/obj/itsav.glb" 
-                    camera-controls 
-                    camera-orbit="-160deg" 
-                    auto-rotate
-                    disable-zoom
-                    auto-rotate-delay="0"
-                    disable-pan
-                    loading="lazy">
-                    </model-viewer>
+        <div class="contact reveal">
+            <form class="contact__form" action="https://api.web3forms.com/submit" id="1c0b0955-69d8-4be5-bf13-74ade9c80042" method="POST">
+                <input type="hidden" name="access_key" value="1c0b0955-69d8-4be5-bf13-74ade9c80042">
+                <p class="contact__title">Write to us</p>
+                <div class="contact__row">
+                    <label class="field"><span>Name</span><input type="text" name="name" required autocomplete="name"></label>
+                    <label class="field"><span>Email</span><input type="email" name="email" required autocomplete="email"></label>
                 </div>
-                <div class="absolute-div">
-                    <p class="itsmihai-tit">ItsMihai Official Website</p>
+                <p class="contact__note">Your email will be used to send the answer*</p>
+                <label class="field"><span>Message</span><textarea name="message" rows="5" required></textarea></label>
+                <div class="contact__foot">
+                    <div class="h-captcha" data-captcha="true"></div>
+                    <button class="btn btn--accent" type="submit">Submit Form <span class="btn__arrow">→</span></button>
+                </div>
+                <input type="hidden" name="redirect" value="/send.html">
+            </form>
+
+            <div class="contact__side">
+                <div class="avatar3d" data-avatar="contact" role="img" aria-label="ItsMihai 3D avatar"></div>
+                <div class="contact__card">
+                    <p class="contact__brand">ItsMihai Official Website</p>
                     <p>Email: <a href="mailto:itsmihai.contact@gmail.com">itsmihai.contact@gmail.com</a></p>
                 </div>
             </div>
         </div>
     </div>
+</section>
 
-
-<footer>
-        <div class="footer">
-            <div class="up-footer">
-                <div class="program-container">
-                    <b>Program:</b>
-                    <div>
-                        <p>Monday - Friday: 8<sup>00</sup> - 18<sup>00</sup></p>
-                        <p>Saturday - Sunday: 8<sup>00</sup> - 14<sup>00</sup></p>
-                    </div>
-                </div>
-                <div class="contact-footer">
-                    <b>Contact</b>
-                    <p>Email: itsmihai.contact@gmail.com</p>
-                </div>
-            </div>
-    
-            <div class="down-footer">
-                <p>©2026 Official ItsMihai Website. All copyrights reserved.</p>
-                <p class="devMihai">Website made by: <a href="https://mihaii.com/" target="_blank">devMihai</a></p>
-            </div>
-        </div>
-    </footer>
 </body>
-
 </html>
-
-<!--
-<div class="container-soon-all">
-        <div class="container-soon">
-            <model-viewer class="itsavatar" src="/obj/itsav.glb" camera-controls auto-rotate></model-viewer>
-            <div class="img-cont-soon">
-                <img src="/images/ProfilePic.jpg">
-            </div>
-            <p class="text-soon1 text-soon">Welcome to ItsMihai Hub</p>
-            <p class="text-soon2 text-soon">Come back soon to see new changes. The site is in fully development.</p>
-
-            <a target="_blank" href="https://www.youtube.com/@ItsMihaii" class="link">🡥 View on YouTube </a>
-        </div>
-    </div>
--->
